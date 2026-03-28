@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XML><EVENT><DATA><ID>3</ID>
+<DESC><![CDATA[발렌타인 기간 동안 PC 히트 이펙트에 추가]]>
+</DESC>
+<TYPE>1</TYPE>
+<RESOURCE_TARGET><![CDATA[Hit_Event]]>
+</RESOURCE_TARGET>
+<RESOURCE_EVENT><![CDATA[Hit_Valentine_A_00]]>
+</RESOURCE_EVENT>
+</DATA>
+<DATA><ID>3</ID>
+<DESC><![CDATA[발렌타인 기간 동안 프랍 히트 이펙트에 추가]]>
+</DESC>
+<TYPE>1</TYPE>
+<RESOURCE_TARGET><![CDATA[Hit_Event_Prop]]>
+</RESOURCE_TARGET>
+<RESOURCE_EVENT><![CDATA[Hit_Valentine_A_Prop_00]]>
+</RESOURCE_EVENT>
+</DATA>
+<DATA><ID>4</ID>
+<DESC><![CDATA[성패트릭 기간 동안 PC 히트 이펙트에 추가]]>
+</DESC>
+<TYPE>1</TYPE>
+<RESOURCE_TARGET><![CDATA[Hit_Event]]>
+</RESOURCE_TARGET>
+<RESOURCE_EVENT><![CDATA[Hit_SaintPatrick_A_00]]>
+</RESOURCE_EVENT>
+</DATA>
+<DATA><ID>4</ID>
+<DESC><![CDATA[성패트릭 기간 동안 프랍 히트 이펙트에 추가]]>
+</DESC>
+<TYPE>1</TYPE>
+<RESOURCE_TARGET><![CDATA[Hit_Event_Prop]]>
+</RESOURCE_TARGET>
+<RESOURCE_EVENT><![CDATA[Hit_SaintPatrick_A_Prop_00]]>
+</RESOURCE_EVENT>
+</DATA>
+</EVENT></XML>
